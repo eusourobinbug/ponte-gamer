@@ -1,0 +1,20 @@
+wireguard.dll oficial — baixe da fonte, ele nao vem neste repositorio
+=====================================================================
+
+O programa do Windows precisa do wireguard.dll oficial do wireguard-nt
+(driver do WireGuard para Windows, da WireGuard LLC) para criar o
+adaptador do tunel. Por licenca e por seguranca, esse binario de terceiro
+NAO e distribuido neste repositorio.
+
+Para compilar:
+
+1. Baixe o pacote wireguard-nt oficial em https://download.wireguard.com/
+   (versao usada no desenvolvimento: 0.10.1).
+2. Confira a assinatura digital do arquivo (WireGuard LLC) antes de usar.
+3. Extraia o bin/amd64/wireguard.dll para esta pasta, com este nome:
+       windows/PonteGamer/nativo/wireguard.dll
+4. Rode windows\compilar.bat. O script copia o DLL e o texto da licenca
+   (licencas/wireguard-nt-LICENSE.txt) para a pasta de saida.
+
+A licenca completa esta em licencas/wireguard-nt-LICENSE.txt e o resumo em
+THIRD_PARTY_NOTICES.md. Nao redistribua o DLL solto nem remova os avisos.

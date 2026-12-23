@@ -1,0 +1,59 @@
+# ===== Segredos: NUNCA versionar =====
+# Chaves WireGuard, certificados e assinatura
+*.key
+*.pem
+*.pfx
+*.p12
+*.jks
+*.keystore
+*.crt
+*.cer
+# Configs reais do WireGuard / da Ponte (chaves, endpoint, DDNS, PIN)
+*.conf
+config.json
+ponte.log
+*.log
+# Ambiente e credenciais locais
+.env
+.env.*
+!.env.example
+local.properties
+keystore.properties
+signing.properties
+# Binário de terceiro baixado da fonte oficial (ver nativo/LEIA-ME.txt)
+windows/PonteGamer/nativo/wireguard.dll
+terceiros/
+
+# ===== Builds e saídas geradas =====
+dist/
+build/
+android/build/
+android/app/build/
+windows/PonteGamer/bin/
+windows/PonteGamer/obj/
+testes/java/out/
+*.class
+*.apk
+*.aab
+*.exe
+*.dll
+*.zip
+*.pdb
+*.nupkg
+# (ícone e fontes do projeto são versionados de propósito; não ignorar *.ico/*.ttf)
+
+# ===== Ferramentas / dependências locais =====
+node_modules/
+.gradle/
+.cxx/
+captures/
+
+# ===== Sistema e editores =====
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
